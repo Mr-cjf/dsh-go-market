@@ -1,6 +1,6 @@
 {
   "name": "dsh-cohub",
-  "version": "0.24.2",
+  "version": "0.24.3",
   "title": {
     "zh": "CoHub 中文智能体编排",
     "en": "CoHub Agent Orchestration"
