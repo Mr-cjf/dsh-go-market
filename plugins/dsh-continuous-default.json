@@ -1,0 +1,27 @@
+{
+  "name": "dsh-continuous-default",
+  "version": "1.0.3",
+  "title": {
+    "zh": "默认持续模式",
+    "en": "Default persistent mode"
+  },
+  "summary": {
+    "zh": "让所有新会话默认开启 dsh-continuous-mode 的持续质量模式（Persistent mode），可随时手动关闭。",
+    "en": "Turns dsh-continuous-mode's persistent quality mode on by default for every new session, with a manual off switch."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset",
+    "android"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-go",
+    "dsh-continuous-mode",
+    "persistent-mode",
+    "cordis"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/Mr-cjf/dsh-continuous-default"
+}
